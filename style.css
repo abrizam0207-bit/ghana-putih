@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+ font-family: 'Poppins', sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 48px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    margin: 0 59px;
+}
+nav a:hover{
+    color: #FF7A00;
+}
+header .satuan{
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    margin-top: 5px;
+    margin-left: 200px;
+}
+header .started{
+    width: 137px;
+    height: 52px;
+    color: #fff;
+    background-color: #000;
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    margin-top: -10px;
+    margin-right: 125px;
+}
+header button{
+    width: 137px;
+    height: 52px;
+    color: #fff;
+    background-color: #000;
+    border: none;
+    border-radius: 50px;
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 78px;
+}
+.kiri .besar{
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 118%;
+    letter-spacing: -5px;
+
+}
+.kiri .icons{
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+
+    color: black;
+    font-weight: 500;
+    font-size: 20px;
+}
+.kiri .max{
+    color: #6F6D6D;
+    font-weight: 400;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.kiri b{
+    color: black;
+}
+.hitam {
+    width: 160px;
+    height: 52px;
+    color: #fff;
+    background-color: #000;
+    border: none;
+    border-radius: 50px;
+    margin-top: 40px;
+}
+.putih{
+    width: 160px;
+    height: 52px;
+    color: #000;
+    background-color: #E9E9E9;
+    border: none;
+    border-radius: 50px;
+    margin-top: 40px;
+    margin-left: 24px;
+}
+.img-banner{
+    margin-left: 200px;
+    margin-bottom: 102px;;
+    
+}
+#banner .img-banner img{
+    width: 1500px;
+    /* height: auto; */
+}
